@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "result": "PASS",
+  "source_commit": "88d1d2a5b9b54f9180398e597eda27babad3dd05",
+  "original_source_files": 14,
+  "lean": "4.29.0",
+  "mathlib_commit": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "build_exit": 0,
+  "lake_total_jobs": 8256,
+  "original_modules_compiled": 8,
+  "bridge_contract_exit": 0,
+  "equality_contract_exit": 0,
+  "axiom_audit_exit": 0,
+  "axioms_reported_declarations": 9,
+  "unapproved_axioms": [],
+  "notes": "Historical sources byte-identical; all eight modules compiled, eight named theorem/definition checks in original two contract files, linter warnings only; no claim of new math. Generated dependency lock is additional reproducibility metadata.",
+  "logs": {
+    "lean-build": {
+      "sha256": "db15dc68a071eed4faa6855f5e9173fa7bde5f5438c1d06b8b95a95523e663f5"
+    },
+    "bridge-contract": {
+      "sha256": "ef26657c53887f873f4890cbf443a9fd1fb01dbb9523c64aad3b253ddf65eddc"
+    },
+    "equality-contract": {
+      "sha256": "5359879da9c9c708ca66dced717daab2f2abd9ca7d0ff6d8062492d9ead517c0"
+    },
+    "axioms": {
+      "sha256": "c617b472b2b998c540fa1da24301a2808bb4ad9055f27db6b024cf02f4b5c2a2"
+    }
+  }
+}

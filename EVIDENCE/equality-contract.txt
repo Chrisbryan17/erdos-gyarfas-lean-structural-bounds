@@ -1,0 +1,17 @@
+ErdosGyarfas.EqualityIncidence.auxiliaryGraph.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A] [Fintype B]
+  (S : ErdosGyarfas.EqualityIncidence A B) : SimpleGraph B
+ErdosGyarfas.EqualityIncidence.auxiliaryGraph_four_regular.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A]
+  [Fintype B] [DecidableEq B] (S : ErdosGyarfas.EqualityIncidence A B) : S.auxiliaryGraph.IsRegularOfDegree 4
+ErdosGyarfas.EqualityIncidence.auxiliaryGraph_noFourCycle.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A]
+  [Fintype B] [DecidableEq B] (S : ErdosGyarfas.EqualityIncidence A B) : ErdosGyarfas.NoFourCycle S.auxiliaryGraph
+ErdosGyarfas.four_regular_noFourCycle_card_ge_thirteen.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] [Nonempty V]
+  (J : SimpleGraph V) [DecidableRel J.Adj] (hReg : J.IsRegularOfDegree 4) (hC4 : ErdosGyarfas.NoFourCycle J) :
+  13 ≤ Fintype.card V
+ErdosGyarfas.four_regular_noFourCycle_card_ge_fifteen_direct.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V]
+  [Nonempty V] (J : SimpleGraph V) [DecidableRel J.Adj] (hReg : J.IsRegularOfDegree 4)
+  (hC4 : ErdosGyarfas.NoFourCycle J) : 15 ≤ Fintype.card V
+ErdosGyarfas.EqualityIncidence.auxiliaryGraph_card_ge_fifteen.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A]
+  [Fintype B] [DecidableEq B] [Nonempty B] (S : ErdosGyarfas.EqualityIncidence A B) : 15 ≤ Fintype.card B
+ErdosGyarfas.EqualityIncidence.equality_case_forty_five_direct.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A]
+  [Fintype B] [DecidableEq B] [Nonempty B] (S : ErdosGyarfas.EqualityIncidence A B)
+  (hCard : Fintype.card A = 2 * Fintype.card B) : 45 ≤ Fintype.card A + Fintype.card B

@@ -1,0 +1,15 @@
+'ErdosGyarfas.two_thirds_from_cross_edge_bounds' depends on axioms: [propext, Quot.sound]
+'ErdosGyarfas.two_thirds_fraction_form' depends on axioms: [propext, Quot.sound]
+'ErdosGyarfas.two_thirds_from_partition_and_cross_edges' depends on axioms: [propext, Quot.sound]
+'ErdosGyarfas.carr_two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosGyarfas.EqualityIncidence.auxiliaryGraph_four_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosGyarfas.EqualityIncidence.auxiliaryGraph_noFourCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosGyarfas.four_regular_noFourCycle_card_ge_fifteen_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosGyarfas.EqualityIncidence.auxiliaryGraph_card_ge_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosGyarfas.EqualityIncidence.equality_case_forty_five_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

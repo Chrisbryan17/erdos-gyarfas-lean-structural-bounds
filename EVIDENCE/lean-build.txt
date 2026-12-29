@@ -1,0 +1,75 @@
+✔ [8248/8256] Built ErdosGyarfas.TwoThirds (43s)
+⚠ [8249/8256] Built ErdosGyarfas.GraphBridge (11s)
+warning: ErdosGyarfas/GraphBridge.lean:39:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.mem_cubicVertices`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8250/8256] Built ErdosGyarfas.EqualityGraph (9.3s)
+warning: ErdosGyarfas/EqualityGraph.lean:60:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.EqualityIncidence.mem_leftNeighbors`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/EqualityGraph.lean:65:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.EqualityIncidence.mem_rightNeighbors`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/EqualityGraph.lean:70:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.EqualityIncidence.card_leftNeighbors`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/EqualityGraph.lean:77:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.EqualityIncidence.card_rightNeighbors`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/EqualityGraph.lean:136:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.EqualityIncidence.auxiliaryGraph_adj`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/EqualityGraph.lean:155:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8251/8256] Built ErdosGyarfas.FourRegularBound (7.8s)
+warning: ErdosGyarfas/FourRegularBound.lean:113:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.neighborGraph_adj`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8252/8256] Built ErdosGyarfas.SmallOrder (8.4s)
+warning: ErdosGyarfas/SmallOrder.lean:83:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8253/8256] Built ErdosGyarfas.DartIncidence (7.7s)
+warning: ErdosGyarfas/DartIncidence.lean:101:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.dart_card_eq_four_mul_vertices`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8254/8256] Built ErdosGyarfas.LocallyLinearClosure (8.4s)
+warning: ErdosGyarfas/LocallyLinearClosure.lean:22:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.existsUnique_third_vertex_of_is3Clique`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ErdosGyarfas/LocallyLinearClosure.lean:147:0: automatically included section variable(s) unused in theorem `ErdosGyarfas.card_edgeFinset_eq_twice_vertices`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8255/8256] Built ErdosGyarfas.EqualityConclusion (6.7s)
+Build completed successfully (8256 jobs).
